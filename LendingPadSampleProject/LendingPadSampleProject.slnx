@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../LendingPadSampleProjectData/LendingPadSampleProjectData.csproj" />
+  <Project Path="../LendingPadSampleProjectModel/LendingPadSampleProjectModel.csproj" />
+  <Project Path="LendingPadSampleProject.csproj" />
+</Solution>
