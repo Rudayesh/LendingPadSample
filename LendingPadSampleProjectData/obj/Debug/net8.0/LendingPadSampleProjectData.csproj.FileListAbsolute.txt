@@ -1,0 +1,15 @@
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\bin\Debug\net8.0\LendingPadSampleProjectData.deps.json
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\bin\Debug\net8.0\LendingPadSampleProjectData.dll
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\bin\Debug\net8.0\LendingPadSampleProjectData.pdb
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\bin\Debug\net8.0\LendingPadSampleProjectModel.dll
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\bin\Debug\net8.0\LendingPadSampleProjectModel.pdb
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\obj\Debug\net8.0\LendingPadSampleProjectData.csproj.AssemblyReference.cache
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\obj\Debug\net8.0\LendingPadSampleProjectData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\obj\Debug\net8.0\LendingPadSampleProjectData.AssemblyInfoInputs.cache
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\obj\Debug\net8.0\LendingPadSampleProjectData.AssemblyInfo.cs
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\obj\Debug\net8.0\LendingPadSampleProjectData.csproj.CoreCompileInputs.cache
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\obj\Debug\net8.0\LendingP.6A27718A.Up2Date
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\obj\Debug\net8.0\LendingPadSampleProjectData.dll
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\obj\Debug\net8.0\refint\LendingPadSampleProjectData.dll
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\obj\Debug\net8.0\LendingPadSampleProjectData.pdb
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectData\obj\Debug\net8.0\ref\LendingPadSampleProjectData.dll

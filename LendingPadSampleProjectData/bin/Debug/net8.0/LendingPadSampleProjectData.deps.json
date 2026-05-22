@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "LendingPadSampleProjectData/1.0.0": {
+        "dependencies": {
+          "LendingPadSampleProjectModel": "1.0.0"
+        },
+        "runtime": {
+          "LendingPadSampleProjectData.dll": {}
+        }
+      },
+      "LendingPadSampleProjectModel/1.0.0": {
+        "runtime": {
+          "LendingPadSampleProjectModel.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LendingPadSampleProjectData/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LendingPadSampleProjectModel/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

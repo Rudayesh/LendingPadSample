@@ -1,0 +1,11 @@
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectModel\bin\Debug\net8.0\LendingPadSampleProjectModel.deps.json
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectModel\bin\Debug\net8.0\LendingPadSampleProjectModel.dll
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectModel\bin\Debug\net8.0\LendingPadSampleProjectModel.pdb
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectModel\obj\Debug\net8.0\LendingPadSampleProjectModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectModel\obj\Debug\net8.0\LendingPadSampleProjectModel.AssemblyInfoInputs.cache
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectModel\obj\Debug\net8.0\LendingPadSampleProjectModel.AssemblyInfo.cs
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectModel\obj\Debug\net8.0\LendingPadSampleProjectModel.csproj.CoreCompileInputs.cache
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectModel\obj\Debug\net8.0\LendingPadSampleProjectModel.dll
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectModel\obj\Debug\net8.0\refint\LendingPadSampleProjectModel.dll
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectModel\obj\Debug\net8.0\LendingPadSampleProjectModel.pdb
+C:\Users\rameshr\Desktop\Project File\LendingPadSampleProjectModel\obj\Debug\net8.0\ref\LendingPadSampleProjectModel.dll

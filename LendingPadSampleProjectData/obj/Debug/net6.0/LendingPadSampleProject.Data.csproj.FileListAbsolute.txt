@@ -1,0 +1,15 @@
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\bin\Debug\net6.0\LendingPadSampleProject.Data.deps.json
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\bin\Debug\net6.0\LendingPadSampleProject.Data.dll
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\bin\Debug\net6.0\LendingPadSampleProject.Data.pdb
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\bin\Debug\net6.0\LendingPadSampleProject.Model.dll
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\bin\Debug\net6.0\LendingPadSampleProject.Model.pdb
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\obj\Debug\net6.0\LendingPadSampleProject.Data.csproj.AssemblyReference.cache
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\obj\Debug\net6.0\LendingPadSampleProject.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\obj\Debug\net6.0\LendingPadSampleProject.Data.AssemblyInfoInputs.cache
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\obj\Debug\net6.0\LendingPadSampleProject.Data.AssemblyInfo.cs
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\obj\Debug\net6.0\LendingPadSampleProject.Data.csproj.CoreCompileInputs.cache
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\obj\Debug\net6.0\LendingP.0BAEEBC1.Up2Date
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\obj\Debug\net6.0\LendingPadSampleProject.Data.dll
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\obj\Debug\net6.0\refint\LendingPadSampleProject.Data.dll
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\obj\Debug\net6.0\LendingPadSampleProject.Data.pdb
+C:\Users\rameshr\Desktop\LendingPadSampleProject.Data\obj\Debug\net6.0\ref\LendingPadSampleProject.Data.dll
