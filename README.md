@@ -1,6 +1,6 @@
 # LendingPad Sample Project
 
-## 📌 Overview
+## Overview
 
 This project is a **.NET 8.0 Web API** implementation built as part of a technical assignment. It demonstrates RESTful API design, clean coding practices, and usage of an **in-memory data provider** instead of a database like RavenDB.
 
